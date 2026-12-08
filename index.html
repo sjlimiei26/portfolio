@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>임수진 | 백엔드 개발자 포트폴리오</title>
+  <meta name="description" content="문제를 해결하는 백엔드 개발자 임수진의 포트폴리오">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__in">
+      <a class="nav__brand" href="#top" id="brand"></a>
+      <nav class="nav__links" aria-label="주요 메뉴">
+        <a href="#projects">프로젝트</a>
+        <a href="#skills">기술 스택</a>
+        <a href="#experience">경력/활동</a>
+        <a href="#contact">연락처</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero__in">
+        <p class="eyebrow" id="hero-position"></p>
+        <h1 class="hero__title" id="hero-headline"></h1>
+        <p class="hero__tag" id="hero-tagline"></p>
+        <p class="hero__intro" id="hero-intro"></p>
+        <div class="hero__links" id="hero-links"></div>
+        <ul class="strengths" id="strengths"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Projects</p>
+          <h2>주요 프로젝트</h2>
+          <p class="section__sub">문제 → 해결 → 성과 순서로 요약했습니다. 카드를 눌러 상세 내용을 확인하세요.</p>
+        </header>
+        <div class="cards" id="project-cards"></div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="skills">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Tech Stack</p>
+          <h2>기술 스택</h2>
+          <p class="section__sub">숙련도 점수 대신, 각 기술로 실제 무엇을 해봤는지 적었습니다.</p>
+        </header>
+        <div class="skills" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="eyebrow">Experience</p>
+          <h2>경력 · 교육 · 활동</h2>
+        </header>
+        <div class="exp">
+          <ol class="timeline" id="timeline"></ol>
+          <aside class="side">
+            <div class="side__block">
+              <h3>자격 정보</h3>
+              <ul class="certs" id="certs"></ul>
+            </div>
+            <div class="side__block" id="activities"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact">
+      <div class="wrap contact">
+        <p class="eyebrow">Contact</p>
+        <h2>연락처</h2>
+        <p class="section__sub" id="contact-msg"></p>
+        <ul class="contact__list" id="contact-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap" id="footer"></div>
+  </footer>
+
+  <dialog class="modal" id="modal" aria-labelledby="modal-title">
+    <div class="modal__box" id="modal-box"></div>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
